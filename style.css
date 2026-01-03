@@ -1,0 +1,37 @@
+.choice-emoji {
+    font-size: 40px;
+    display: inline-block;
+    transition: transform 0.3s;
+}
+
+.choice-emoji.animate {
+    animation: bounce 0.5s;
+}
+
+@keyframes bounce {
+    0% { transform: translateY(0); }
+    25% { transform: translateY(-20px); }
+    50% { transform: translateY(0); }
+    75% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+
+.result h2.win { color: green; }
+.result h2.lose { color: red; }
+.result h2.tie { color: orange; }
+
+button {
+    font-size: 18px;
+    padding: 10px 20px;
+    margin: 10px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    background-color: #4CAF50;
+    color: white;
+    transition: all 0.3s, transform 0.2s;
+}
+
+button:hover { transform: scale(1.1); }
+.reset-btn { background-color: #f44336; }
+.reset-btn:hover { background-color: #d32f2f; }
